@@ -1,6 +1,16 @@
 export const extraSources={
   "03": [
     {
+      "title": "Louvre: titik sentuh persiapan kunjungan",
+      "url": "https://www.louvre.fr/en/visit"
+    },
+    {
+      "title": "Smithsonian: titik sentuh akses",
+      "url": "https://naturalhistory.si.edu/visit/accessibility"
+    }
+  ],
+  "04": [
+    {
       "title": "Kisah Batu Rosetta",
       "url": "https://www.britishmuseum.org/collection/object/Y_EA24"
     },
@@ -15,12 +25,6 @@ export const extraSources={
     {
       "title": "Motif batik Wukirsari",
       "url": "https://jadesta.kemenpar.go.id/desa/wukirsari"
-    }
-  ],
-  "04": [
-    {
-      "title": "Destination Canada: kebijakan interaksi media sosial",
-      "url": "https://www.destinationcanada.com/en-ca/social-media-policy"
     }
   ],
   "05": [
