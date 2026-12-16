@@ -1,0 +1,1 @@
+{"name":"par307-lab","type":"module","private":true,"scripts":{"test":"node --test tests.mjs"}}
