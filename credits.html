@@ -1,1 +1,34 @@
-<!DOCTYPE html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Kredit | PAR 307</title><link rel="stylesheet" href="style.css"><main class="wrap"><h1>Kredit visual</h1><p>Foto berikut menampilkan konteks lokasi. Foto bukan materi kampanye dan kredit tidak menyiratkan dukungan fotografer kepada situs ini.</p><ul id="credits"></ul><a href="./">Kembali ke laboratorium</a></main><script type="module">import {photos} from './content.js';const ul=document.getElementById('credits');for(const [name,by,lic,f] of Object.values(photos)){const li=document.createElement('li');const a=document.createElement('a');a.href='https://commons.wikimedia.org/wiki/File:'+f;a.textContent=name+' — '+by;const l=document.createElement('a');l.href='https://creativecommons.org/licenses/'+lic+'/';l.textContent=lic.startsWith('by-sa')?'CC BY-SA '+lic.split('/')[1]:'CC BY '+lic.split('/')[1];li.append(a,' · ',l,' · ukuran disesuaikan; tampilan dipotong sesuai bingkai.');ul.append(li);}</script></html>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kredit | PAR 307</title>
+  <meta name="theme-color" content="#173438">
+  <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<main class="wrap credits">
+  <p class="kicker">PAR 307 · Laboratorium pembelajaran</p>
+  <h1>Kredit visual</h1>
+  <p>Foto berikut menampilkan konteks lokasi. Foto bukan materi kampanye dan kredit tidak menyiratkan dukungan fotografer kepada situs ini.</p>
+  <ul id="credits"></ul>
+  <p><a href="./">← Kembali ke laboratorium</a></p>
+</main>
+<script type="module">
+import { photos } from './content.js?v=2';
+const ul = document.getElementById('credits');
+for (const [name, by, lic, file] of Object.values(photos)) {
+  const li = document.createElement('li');
+  const a = document.createElement('a');
+  a.href = 'https://commons.wikimedia.org/wiki/File:' + file;
+  a.textContent = name + ' — ' + by;
+  const l = document.createElement('a');
+  l.href = 'https://creativecommons.org/licenses/' + lic + '/';
+  l.textContent = (lic.startsWith('by-sa') ? 'CC BY-SA ' : 'CC BY ') + lic.split('/')[1];
+  li.append(a, ' · ', l, ' · ukuran disesuaikan dan dikompres (JPG/WebP); tampilan dipotong sesuai bingkai.');
+  ul.append(li);
+}
+</script>
+</body>
+</html>
